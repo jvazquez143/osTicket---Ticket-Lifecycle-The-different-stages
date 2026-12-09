@@ -5,7 +5,7 @@
 
 This will walk you through the different tickets that are submitted by workers and the processing required to complete each ticket in a timely and satisfactory matter. 
 
-Environments and Technologies Used
+Environments and Technologies Used:
 * Microsoft Azure (Virtual Machines)
 * Remote Desktop
 * Internet Information Service (IIS)
