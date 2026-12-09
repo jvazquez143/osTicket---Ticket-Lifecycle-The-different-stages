@@ -17,8 +17,11 @@ Operating Systems Used:
 Ticket Lifecycle Stages:
 
 *Intake
+
 *Assignment and Communication
+
 *Working the Issue
+
 *Resolution
 
 *Intake:
