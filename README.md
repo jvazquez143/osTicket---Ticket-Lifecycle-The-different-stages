@@ -77,5 +77,7 @@ Ticket is now closed and the workflow will continue as normal.
 *Key take away
 
 It is very important to triage the ticket in a timely matter to ensure the issue can be solved and prevent any preventable production loss. 
+
 Tickets should be solved in the order they are received and the severity they pose to the company. 
+
 Communication and documentation is very important.
