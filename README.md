@@ -12,7 +12,7 @@ Environments and Technologies Used:
 
 Operating Systems Used:
 
-*Windows 10 (21H2)
+*Windows 11 (21H2)
 
 Ticket Lifecycle Stages:
 
