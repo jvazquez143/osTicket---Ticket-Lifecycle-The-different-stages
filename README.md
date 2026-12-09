@@ -15,6 +15,7 @@ Operating Systems Used:
 *Windows 10 (21H2)
 
 Ticket Lifecycle Stages:
+
 *Intake
 *Assignment and Communication
 *Working the Issue
