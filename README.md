@@ -72,4 +72,10 @@ Now that the team member has been able to successfully solve the ticket and reso
 <img width="863" height="278" alt="image" src="https://github.com/user-attachments/assets/c34e948a-cf6a-4d5d-856d-0d8cb17a311a" />
 <img width="821" height="299" alt="image" src="https://github.com/user-attachments/assets/7f67f3aa-44bc-4661-8567-548a496dd966" />
 
+Ticket is now closed and the workflow will continue as normal. 
 
+*Key take away
+
+It is very important to triage the ticket in a timely matter to ensure the issue can be solved and prevent any preventable production loss. 
+Tickets should be solved in the order they are received and the severity they pose to the company. 
+Communication and documentation is very important.
